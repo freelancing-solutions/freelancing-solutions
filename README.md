@@ -15,6 +15,7 @@ Building robust, scalable APIs that power modern businesses
 - **Comprehensive Documentation** & Testing
 
 **Recent Projects:**
+- Tenders SA(https://www.tenders-sa.org)
 - [Intelligent Stock Market API](https://github.com/MJ-API-Development/stock-api-pythonsdk)
 - [Financial News API Service](https://github.com/MJ-API-Development/NewsAPI)
 
