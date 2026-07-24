@@ -192,6 +192,17 @@ Open-source legal technology project focused on making sentencing information mo
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Intelligent EOD Stock Market API](https://github.com/MJ-API-Development/stock-api-pythonsdk)
+
+A Python SDK for accessing global end-of-day stock data, exchange information, financial news, market trends and sentiment analysis.
+
+`Python` `REST API` `Financial Data` `Market Intelligence`
+
+</td>
+</tr>
 </table>
 
 ## Current interests
