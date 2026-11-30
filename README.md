@@ -60,6 +60,47 @@ A South African procurement intelligence platform helping businesses discover op
 * Joint venture discovery and assessment tools
 * Procurement data and API services
 
+## 🚀 Other Products & Platforms
+
+Beyond Tenders-SA, I am building and contributing to a broader portfolio of practical software products through **Custom Logic SA**.
+
+### UniLedger
+**Financial automation and accounting technology**
+
+[Website](https://uniledger.co.za/) · [GitHub Repository](https://github.com/Custom-Logic/uniledger)
+
+UniLedger is a financial automation platform focused on financial-data ownership, intelligent document processing, automated transaction categorisation and transparent accounting rules.
+
+Current development includes:
+- Bank statement and transaction extraction.
+- Automated transaction categorisation and recategorisation.
+- Duplicate transaction detection and verification.
+- Trial Balance and financial reporting.
+- Financial compliance workflows, including VAT-related functionality under development.
+
+### AI Tenders SA
+**Free AI-powered tools supporting Tenders-SA**
+
+[Website](https://aitenderssa.co.za/) · [GitHub Repository](https://github.com/Tenders-SA/satendersai)
+
+AI Tenders SA is a supporting platform providing free tender-related tools. Its purpose is to make useful AI-powered tools accessible while introducing more businesses to the broader capabilities of Tenders-SA.
+
+It is a promotional and user-acquisition channel for Tenders-SA, not a separate competing procurement platform.
+
+### PSiRA Security
+**Security-industry verification and compliance technology**
+
+[Website](https://psirasecurity.co.za/) · [GitHub Repository](https://github.com/Custom-Logic/psirasecurity)
+
+A specialised platform focused on supporting South Africa's private security industry through PSiRA-related business and employee verification, compliance workflows, and supporting-document management.
+
+### Custom Logic SA
+**Technology company and product development**
+
+[Website](https://customlogic.tech/) · [GitHub Repository](https://github.com/Custom-Logic/custom-logic)
+
+Custom Logic SA is the technology company behind this portfolio. It focuses on designing, developing and operating practical digital platforms, automation systems and intelligent software solutions.
+
 </td>
 <td width="35%" align="center" valign="middle">
 
